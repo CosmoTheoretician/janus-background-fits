@@ -23,6 +23,8 @@ under ΛCDM. No negative-density twin sector of any equation of state fits. The 
 structure-formation mechanism survives growth data at $\approx 2\sigma$, but only in a $q_0$ window
 the expansion data forbid. Every number can be rerun from this repository.
 
+**Explication en français, sans formalisme :** [Comprendre le test du modèle Janus, pas à pas](docs/comprendre_le_test.md)
+
 Companion projects: N-body simulations of the Janus twin-matter dynamics (simulation repository), and
 [skua](https://github.com/CosmoTheoretician/skua), which carries the test rig forward to the question
 of what the same data say about evolving dark energy.
@@ -462,9 +464,8 @@ not the expansion history, and would not change the background result either way
 ## Caveats
 
 - H(z) is derived here from the published $a(u) = \alpha^2 \cosh^2 u$ and confirmed against the
-  authors' own distance formula and conservation law; the authors have been invited to confirm
-  it is the expansion law they defend. If they propose a different background, the pipeline
-  reruns directly.
+  authors' own distance formula and conservation law; the authors were invited to comment on 1 November and 1 December 2026. If they propose a
+different background, the pipeline reruns directly.
 - BAO assumes the acoustic scale is a fixed comoving ruler after recombination; a constant
   $r_d$ is free, but a redshift-dependent distortion by twin matter would need modelling (see
   Anticipated objections).
@@ -496,6 +497,12 @@ Janus model
 - Petit J.-P., D'Agostini G. (2026), "The Janus Cosmological Model predicted a law of expansion
   with variable acceleration as early as 2014", Zenodo, doi:10.5281/zenodo.18368285 (not peer-reviewed).
 - Damour T. (2019), "Sur le 'modèle Janus' de J. P. Petit", IHES note (theoretical consistency critique).
+- Damour T. (2022), "Incohérence physique et mathématique du modèle Janus de J.-P. Petit et coll.",
+  IHES note (December 2022).
+- Petit J.-P., D'Agostini G., Debergh N. (2026), "Reasoned Challenge to T. Damour's Rejection of the
+  Janus Model", Journal of Modern Physics (authors' response to the theoretical criticism).
+- Luminet J.-P. (2026), "Univers jumeaux et gravité bimétrique", Inference / Futura-Sciences blog
+  (theoretical critique).
 
 Data
 - Cosmic chronometers: Moresco M. et al. (2012) JCAP 08, 006; Moresco M. (2015) MNRAS 450,
