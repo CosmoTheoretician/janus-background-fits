@@ -81,7 +81,7 @@ l'auraient montré.
 
 ## 7. Les résultats
 
-**Avec les supernovæ seules**, sans aucune BAO :
+**Avec les supernovae seules**, sans aucune BAO :
 - la valeur publiée q₀ = −0,087 est rejetée dans chacun des deux catalogues, à environ
   4,7σ (une chance sur plusieurs centaines de milliers que ce soit un hasard) ;
 - même avec q₀ libre, le modèle standard fait nettement mieux, dans les deux catalogues.
@@ -93,7 +93,7 @@ l'auraient montré.
 
 **Le point le plus parlant : les mesures se contredisent sous Janus.**
 Chaque méthode, prise séparément, choisit sa propre valeur de q₀ :
-- les supernovæ veulent q₀ ≈ −0,02 ;
+- les supernovae veulent q₀ ≈ −0,02 ;
 - les BAO veulent q₀ ≈ +0,10.
 
 Il n'existe **aucune** valeur de q₀ qui satisfasse les deux. Avec le modèle standard, au
@@ -129,7 +129,7 @@ suppose n'est pas le nôtre.
 L'article de 2018 obtenait un χ² « excellent » sur 740 supernovæ. Mais :
 
 1. presque n'importe quelle loi d'expansion raisonnable obtient un χ² de ce niveau avec
-   des supernovæ ; seule la **comparaison** avec un autre modèle est informative, et elle
+   des supernovae ; seule la **comparaison** avec un autre modèle est informative, et elle
    n'a pas été faite ;
 2. les paramètres d'étalonnage des supernovae avaient été **repris de l'analyse du modèle
    standard** au lieu d'être laissés libres (c'est écrit dans la section 4 de l'article).
@@ -167,7 +167,7 @@ façon :
 - la **dérive des décalages spectraux**, mesurable par le futur télescope européen ELT :
   Janus et le modèle standard prédisent des signes **opposés** ;
 - les **sirènes gravitationnelles** (fusions d'étoiles à neutrons vues par les ondes
-  gravitationnelles), qui mesurent les distances sans supernovæ ni BAO.
+  gravitationnelles), qui mesurent les distances sans supernovae ni BAO.
 
 ## 13. Vérifier par soi-même
 
