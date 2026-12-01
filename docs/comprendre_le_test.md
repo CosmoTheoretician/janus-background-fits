@@ -36,10 +36,10 @@ Imaginez que vous voulez reconstituer le trajet d'une voiture sans compteur. Vou
 1. **Mesurer sa vitesse à différents moments.** C'est ce que font les *chronomètres
    cosmiques* : on mesure directement la vitesse d'expansion à différentes époques grâce à
    l'âge des étoiles dans des galaxies passives.
-2. **Regarder des lampes de puissance connue.** Les *supernovæ de type Ia* sont des
+2. **Regarder des lampes de puissance connue.** Les *supernovae de type Ia* sont des
    explosions d'étoiles qui brillent toutes à peu près pareil. Plus elles paraissent faibles,
    plus elles sont loin. On en utilise deux grands catalogues indépendants : **Pantheon+**
-   (1590 supernovæ) et **DES** (1820 supernovæ).
+   (1590 supernovae) et **DES** (1820 supernovæ).
 3. **Utiliser une règle graduée.** Les galaxies ont tendance à se placer à une distance
    caractéristique les unes des autres, une « trace » laissée par l'univers primordial
    (les *BAO*). Cette règle a la même taille partout. En la regardant à différentes
@@ -51,7 +51,7 @@ doivent toutes être d'accord avec lui.
 
 ## 4. Laisser au modèle toutes ses chances
 
-Deux quantités sont mal connues : la puissance exacte des « lampes » (les supernovæ) et la
+Deux quantités sont mal connues : la puissance exacte des « lampes » (les supernovae) et la
 longueur exacte de la « règle » (les BAO). Ces quantités dépendent de choses que le modèle
 Janus ne décrit pas, comme l'univers primordial.
 
@@ -131,7 +131,7 @@ L'article de 2018 obtenait un χ² « excellent » sur 740 supernovæ. Mais :
 1. presque n'importe quelle loi d'expansion raisonnable obtient un χ² de ce niveau avec
    des supernovæ ; seule la **comparaison** avec un autre modèle est informative, et elle
    n'a pas été faite ;
-2. les paramètres d'étalonnage des supernovæ avaient été **repris de l'analyse du modèle
+2. les paramètres d'étalonnage des supernovae avaient été **repris de l'analyse du modèle
    standard** au lieu d'être laissés libres (c'est écrit dans la section 4 de l'article).
 
 Avec les catalogues actuels, l'étalonnage libre et la comparaison faite, le modèle
