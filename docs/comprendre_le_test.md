@@ -144,10 +144,10 @@ Une note de janvier 2026 affirme que DESI confirme Janus, parce que DESI suggèr
 diminue avec le temps. La note ne compare aucune mesure. Et les deux histoires sont en
 réalité opposées :
 
-- dans l'analyse de DESI, l'univers **décélérait** jusqu'à il y a environ six milliards
-  d'années, et accélère **le plus fort aujourd'hui** ;
-- dans Janus, l'accélération est **la plus forte au début** et n'a jamais été précédée
-  d'une décélération.
+- dans l'analyse de DESI, l'univers **freinait** jusqu'à z ≈ 0,8 ; ensuite l'accélération a augmenté,
+  et elle semble ralentir légèrement depuis peu (maximum vers z ≈ 0,2) ;
+- dans Janus, l'accélération est **positive à toute époque** et grandit en remontant dans le passé,
+  sans jamais de phase de freinage (équation a²ä = constante, présente dans tous les articles du modèle).
 
 Les mesures de DESI portent justement sur l'époque où ces deux histoires diffèrent le plus.
 C'est pour cela qu'elles sont les données qui rejettent Janus le plus fortement.
