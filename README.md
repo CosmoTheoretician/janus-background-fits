@@ -79,6 +79,7 @@ negative. Fitting Janus with $q_0$ free therefore tests that entire family.
 | `sirens.py` | — | siren $H_0$ vs fitted $H_0$; $D_L(z)$ forecast for Einstein Telescope / Cosmic Explorer |
 | `nbody_growth_check.py` | companion N-body run | growth of the lowest box modes vs linear two-fluid theory, no free parameters |
 | `twin_eos_fit.py [des]` | CC + BAO + SN | closure test: baryons only + curvature + twin sector of free density and CPL $w(a)$ |
+| `acceleration_history.py` | — | expansion speed, deceleration parameter and acceleration: ΛCDM, DESI w0wa, Janus |
 
 Outputs (tables and plots) are in `results/`.
 
@@ -443,18 +444,24 @@ prediction for $z > 5.75$ cannot be rescued at $z > 5.75$. If such predictions a
 pipeline can test them in minutes.
 
 **"DESI's result ('dark energy was more important in the past') confirms Janus's decreasing
-acceleration" (Petit & D'Agostini, Zenodo, January 2026).** The note compares two
-qualitative statements and no data. The histories are opposite where DESI measures: in the
-DESI $w_0w_a$ fit (as in ΛCDM) the universe *decelerated* until $z \approx 0.7$ and accelerates
-most strongly today ($q \approx -0.28$ now, $+0.1$ at $z = 1$); in Janus the acceleration is
-strongest at the start of the dust era and there is never a decelerating epoch
-($q = -0.09$ now, $-0.21$ at $z = 1$, diverging at $z = 5.75$). DESI's BAO lie at
-$z = 0.3$–$2.3$, in the era where the two differ most, which is why they are the dataset that
-rejects Janus hardest ($\chi^2 \approx 2389$ at $q_0 = -0.087$ vs $\approx 12$ for ΛCDM).
+acceleration" (Petit & D'Agostini, Zenodo, January 2026).** True at low redshift, opposite where DESI
+measures. In DESI's DR2 $w_0w_a$ analysis (Lodha et al. 2025, Sect. III) the acceleration peaks around
+$z \approx 0.1$–$0.5$ and is slightly weaker today, so "stronger acceleration in the recent past" is fair.
+But the same analysis finds acceleration beginning at $z_{\rm acc} \approx 0.8$ (vs 0.65 in ΛCDM), with
+deceleration before. In Janus the dust-era equation is $a^2\ddot a = $ const $> 0$ in every paper (2014,
+eq. 13a; 2018, eq. 3, $q = -1/(2\sinh^2 u) < 0$; 2026 note, eq. 28), so $\ddot a \propto (1+z)^2$: positive at
+all epochs and growing into the past, for any $q_0 < 0$. In units of $H_0^2$, $\ddot a$ is 0.54 today in ΛCDM
+(its maximum); 0.28 today in DESI's fit, peaking at 0.31 near $z \approx 0.2$ and negative beyond
+$z \approx 0.8$; and 0.09 today in Janus, 0.35 at $z = 1$, 1.4 at $z = 3$, never negative. More than half
+of DESI's BAO measurements lie at $z > 0.8$, where the histories are opposite, which is why they reject
+Janus hardest ($\chi^2 \approx 2389$ at $q_0 = -0.087$ vs $\approx 12$ for ΛCDM). The recent slowdown is a
+$w_0w_a$ result and is not significant with Pantheon+ (Wang, Yu & Wu 2025); the earlier deceleration is
+present in every analysis.
 
-**"The growth data allow the mechanism."** They do, at $\approx 2\sigma$, for
-$q_0 \in [-0.13, -0.04]$ — a window the expansion data exclude. A mechanism that works only in
-a background the data forbid is not evidence for the model.
+![Expansion speed, deceleration parameter and acceleration for ΛCDM, DESI's w0wa fit and Janus](results/acceleration_history.png)
+*Expansion speed, deceleration parameter and acceleration versus redshift for flat ΛCDM, DESI's $w_0w_a$
+best fit and Janus. ΛCDM and DESI decelerate before $z \approx 0.65$ and $0.8$; DESI's acceleration peaks
+near $z \approx 0.2$; Janus never decelerates and its acceleration grows as $(1+z)^2$ into the past.*
 
 **"The authors' own tests: the dipole-repeller dimming ring and the EHT brightness-temperature
 ratio ≈ 3."** These are the model's stated falsifiable predictions (2024 §13; 2026 note §4) and
@@ -503,6 +510,8 @@ Janus model
   Janus Model", Journal of Modern Physics (authors' response to the theoretical criticism).
 - Luminet J.-P. (2026), "Univers jumeaux et gravité bimétrique", Inference / Futura-Sciences blog
   (theoretical critique).
+- Petit J.-P., D'Agostini G. (2014), "Negative mass hypothesis in cosmology and the nature of dark
+  energy", Astrophys. Space Sci. 354, 611 (eq. 13a: the dust-era equation).
 
 Data
 - Cosmic chronometers: Moresco M. et al. (2012) JCAP 08, 006; Moresco M. (2015) MNRAS 450,
@@ -511,6 +520,9 @@ Data
 - DESI DR2 BAO: Abdul Karim M. et al. (DESI Collaboration) (2025) Phys. Rev. D 112, 083515;
   values as tabulated in arXiv:2604.11106, Table 2. Fiducial-cosmology systematics:
   Pérez-Fernández A. et al. (2025) JCAP 01, 144.
+- Lodha K. et al. (DESI Collaboration) (2025), "Extended dark energy analysis using DESI DR2 BAO
+  measurements", Phys. Rev. D 112, 083511 (arXiv:2503.14743).
+- Wang J., Yu H., Wu P. (2025), "Revisiting cosmic acceleration with DESI BAO", arXiv:2507.22575.
 - Pantheon+: Scolnic D. et al. (2022) ApJ 938, 113; Brout D. et al. (2022) ApJ 938, 110;
   github.com/PantheonPlusSH0ES/DataRelease.
 - SH0ES: Riess A. G. et al. (2022) ApJL 934, L7.
